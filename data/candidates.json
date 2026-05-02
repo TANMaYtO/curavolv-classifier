@@ -1,0 +1,103 @@
+[
+  {
+    "id": "Sample_FreshGrad_01",
+    "degree": "BDS",
+    "institution": "Maharashtra University of Health Sciences",
+    "gpa": null,
+    "graduation_year": null,
+    "years_experience": 0,
+    "subjects": [
+      "anatomy", "physiology", "biochemistry", "pathology",
+      "pharmacology", "community medicine", "oral medicine", "dental surgery"
+    ],
+    "experience": [],
+    "strengths": ["Judgment", "Leadership", "Perspective", "Honesty", "Social Intelligence"],
+    "sop": "wants to transition from clinical to administrative leadership. interested in organizational leadership and quality improvement at a large healthcare organization."
+  },
+  {
+    "id": "Sample_MPH_Community_01",
+    "degree": "BA Sociology",
+    "institution": "University of Mumbai",
+    "gpa": 3.5,
+    "graduation_year": 2022,
+    "years_experience": 1,
+    "subjects": [
+      "sociology", "community development", "social research methods",
+      "health and society", "cultural anthropology", "gender studies"
+    ],
+    "experience": [
+      "Community Outreach Coordinator at a rural health NGO"
+    ],
+    "strengths": ["Kindness", "Social Intelligence", "Teamwork", "Fairness", "Perspective"],
+    "sop": "wants to design community health programs addressing social determinants of health. long-term goal to lead health equity programs at a state health department."
+  },
+  {
+    "id": "Sample_MBA_Finance_01",
+    "degree": "BCom Accounting and Finance",
+    "institution": "Symbiosis International",
+    "gpa": 3.7,
+    "graduation_year": 2020,
+    "years_experience": 3,
+    "subjects": [
+      "financial accounting", "corporate finance", "cost accounting",
+      "business law", "economics", "taxation", "auditing"
+    ],
+    "experience": [
+      "Senior Associate Healthcare Audit at Deloitte India"
+    ],
+    "strengths": ["Judgment", "Prudence", "Honesty", "Perseverance", "Self-Regulation"],
+    "sop": "wants to move into healthcare CFO track. interested in revenue cycle optimization, payer contracting, and capital allocation in health systems."
+  },
+  {
+    "id": "Sample_MSHI_Tech_01",
+    "degree": "BTech Computer Science",
+    "institution": "VIT Vellore",
+    "gpa": 3.6,
+    "graduation_year": 2021,
+    "years_experience": 2,
+    "subjects": [
+      "data structures", "algorithms", "database systems",
+      "python", "java", "machine learning", "cloud computing"
+    ],
+    "experience": [
+      "Software Developer at a health-tech startup working on EHR integration"
+    ],
+    "strengths": ["Curiosity", "Judgment", "Love of Learning", "Creativity", "Perseverance"],
+    "sop": "wants to bridge clinical workflows with technology. interested in EHR optimization, FHIR interoperability, and clinical decision support. long-term goal is Director of Health Informatics."
+  },
+  {
+    "id": "Sample_MHA_LTC_01",
+    "degree": "BSc Nursing",
+    "institution": "AIIMS Delhi",
+    "gpa": 3.8,
+    "graduation_year": 2019,
+    "years_experience": 4,
+    "subjects": [
+      "anatomy", "physiology", "geriatric nursing", "community health nursing",
+      "mental health nursing", "pharmacology", "nursing administration"
+    ],
+    "experience": [
+      "2 years general ward nurse at Apollo Hospitals",
+      "2 years geriatric unit nurse at Apollo Hospitals"
+    ],
+    "strengths": ["Kindness", "Perspective", "Leadership", "Teamwork", "Gratitude"],
+    "sop": "wants to move from bedside nursing into managing long-term care facilities. interested in memory care program design and quality improvement for aging populations."
+  },
+  {
+    "id": "Sample_MPH_Policy_01",
+    "degree": "BA Political Science",
+    "institution": "St. Xaviers College Mumbai",
+    "gpa": 3.4,
+    "graduation_year": 2023,
+    "years_experience": 0,
+    "subjects": [
+      "political science", "public policy", "constitutional law",
+      "international relations", "political philosophy", "public administration"
+    ],
+    "experience": [
+      "3-month internship at a health policy think tank"
+    ],
+    "strengths": ["Leadership", "Perspective", "Judgment", "Social Intelligence", "Fairness"],
+    "sop": "passionate about using policy levers to improve healthcare access. inspired by Ayushman Bharat scheme. wants to work in government health policy or advocacy. long-term goal is to shape national health legislation."
+  }
+]
